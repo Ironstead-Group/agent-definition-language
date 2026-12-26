@@ -1,5 +1,15 @@
 # Agent Definition Language (ADL)
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** ADL is now developed in the
+> [agent-definition-language](https://github.com/agent-definition-language) organization:
+>
+> - Specification: [agent-definition-language/specification](https://github.com/agent-definition-language/specification)
+> - SDKs and tools: [agent-definition-language/implementations](https://github.com/agent-definition-language/implementations)
+> - Documentation: [adl-spec.org](https://adl-spec.org)
+>
+> Please open new issues and pull requests there. This copy is kept so that existing links keep working.
+
 The **Agent Definition Language (ADL)** is a vendor-neutral, machine-readable specification for describing AI agents — their identity, permissions, lifecycle, and compliance — in one auditable document. Think of it as [OpenAPI](https://www.openapis.org/) for AI agents.
 
 **Documentation:** [adl-spec.org](https://adl-spec.org)
